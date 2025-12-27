@@ -250,6 +250,7 @@
     }
     @keyframes shine{ 0%,100%{transform:translateX(-10%)} 50%{transform:translateX(10%)} }
 
+    .videoFrame iframe,
     video{
       width:100%;
       display:block;
@@ -443,10 +444,13 @@
 
             <div class="videoFrame">
               <!-- CAMBIA el src por tu video -->
-              <video controls playsinline preload="metadata" poster="poster.jpg">
-                <source src="video-machis.mp4" type="video/mp4" />
-                Tu navegador no soporta video :(
-              </video>
+              <iframe
+                src="https://www.youtube.com/embed/TIt1R0LbsVs"
+                title="Video para Machis"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+              ></iframe>
             </div>
 
             
